@@ -1,0 +1,23 @@
+1. Installation Steps for APK (Android)
+
+* Download the APK file to your Android device, or copy it to any folder.
+* Open File Manager.
+* Navigate to the folder where the APK file is located.
+* Tap the APK file.
+* If you see a message about Install unknown apps, enable Allow from this source.
+* Tap Install.
+* After installation, tap Open to launch the app.
+
+2. How to Run Release Build Locally
+
+* Connect your Android device with USB debugging enabled.
+
+You can use either of the following:
+
+Method 1: Run directly in release mode
+flutter run --release
+Method 2: Build the release APK and install
+flutter build apk --release
+flutter install
+
+
